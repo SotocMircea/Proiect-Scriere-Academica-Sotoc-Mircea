@@ -5,7 +5,7 @@
 
 using namespace std;
 
-int v[100005];
+int v[100005],tmp[100005];
 
 void selectionsort(int v[], int n)
 {
@@ -55,7 +55,6 @@ void insertionsort(int v[], int n)
 
 void mergesort(int v[], int st, int dr)
 {
-    int tmp[100005];
     if(st < dr)
     {
         int m = (st + dr) / 2;
